@@ -1,0 +1,24 @@
+-- Question 1 
+-- Write an SQL statement to create a table named student with the following columns:
+
+-- id (an integer and the primary key)
+-- fullName (a text field with a maximum of 100 characters)
+-- age (an integer
+-- 
+
+CREATE TABLE student (
+  Student_ID INT PRIMARY KEY,
+  STUDENT_NAME VARCHAR(100),
+  Age INT);
+
+-- Write an SQL statement to insert at least 3 records into the student table.
+SELECT * FROM student 
+  VALUES (001, "LUKAS", 19)
+         (002, "MARY" 27)  
+         (003, "LUCY", 18);
+
+-- Write an SQL statement to update the age of the student with ID 2 to 20 in the student table.
+
+UPDATE student
+ SET AGE = 20
+ WHERE Student_ID = 002:
