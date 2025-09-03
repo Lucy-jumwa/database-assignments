@@ -1,1 +1,14 @@
+--QUESTION1
 DROP INDEX IdxPhone ON customers;
+
+
+--QUESTION2
+CREATE USER'bob'@'localhost' IDENTIFIED BY 'S$cU3b3';
+
+
+--QUESTION3
+GRANT INSERT ON salesDB.* TO'bob'@'localhost';
+
+
+--question4
+aALTER USER 'BOB'@'localhost' IDENTIFIED BY 'P$5!23';
